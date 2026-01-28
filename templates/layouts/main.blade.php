@@ -37,7 +37,7 @@
                     </div>
                 @endif
                 <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-                    <span class="theme-icon">💡</span>
+                    <img src="https://res.cloudinary.com/ddgxpsauv/image/upload/v1769613066/light-bulb_c4bhh7.png" alt="Toggle theme" class="theme-icon">
                 </button>
             </div>
         </div>

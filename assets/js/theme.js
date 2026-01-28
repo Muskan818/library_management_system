@@ -49,9 +49,17 @@ function setTheme(theme) {
     body.classList.add(`theme-${theme}`);
     body.setAttribute('data-theme', theme);
 
-    // Update icon (💡 for light/on, 🔦 for dark/off)
+    // Update icon to show the OPPOSITE theme (what clicking will switch TO)
     if (themeIcon) {
-        themeIcon.textContent = theme === 'dark' ? '🔦' : '💡';
+        if (theme === 'light') {
+            // Light theme active - show dark icon (click to go dark)
+            themeIcon.src = 'https://res.cloudinary.com/ddgxpsauv/image/upload/v1769613066/light-bulb_c4bhh7.png';
+            themeIcon.alt = 'Switch to dark theme';
+        } else {
+            // Dark theme active - show light icon (click to go light)
+            themeIcon.src = 'https://res.cloudinary.com/ddgxpsauv/image/upload/v1769615466/incandescent-light-bulb_hsji12.png';
+            themeIcon.alt = 'Switch to light theme';
+        }
     }
 
     // Save to cookie
