@@ -1,0 +1,16 @@
+{
+    "name": "library-management-system/library-management-system",
+    "description": "A complete Library Management System with PHP, MySQL, and BladeOne",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "eftec/bladeone": "^4.9",
+        "cloudinary/cloudinary_php": "^3.0",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}

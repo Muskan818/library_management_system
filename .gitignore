@@ -1,0 +1,61 @@
+# ======================
+# OS / Editor files
+# ======================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ======================
+# Composer dependencies
+# ======================
+/vendor/
+
+# ======================
+# Environment variables
+# ======================
+.env
+.env.*
+
+# ======================
+# BladeOne cache (compiled views)
+# ======================
+/cache/
+/storage/cache/
+/storage/views/
+/compiled/
+/views_compiled/
+
+# (BladeOne usually uses one of these – adjust if needed)
+
+# ======================
+# Logs
+# ======================
+*.log
+logs/
+
+# ======================
+# Uploads (if user-generated)
+# ======================
+/uploads/
+/public/uploads/
+
+# ======================
+# PHPUnit / testing
+# ======================
+.phpunit.result.cache
+
+# ======================
+# Node (if using frontend tools)
+# ======================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ======================
+# Temporary files
+# ======================
+tmp/
+temp/
+database_setup.sql
